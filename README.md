@@ -18,7 +18,7 @@ Up to four players can play Campaign or Missions online or on LAN. Everyone need
 
 - Open the same launcher to check for updates. **Update game** installs new game files. **Update & restart** replaces the launcher in place.
 - A canceled install can resume. Use **Verify & repair** if files are damaged. A verified game works offline.
-- Game builds live under `%LOCALAPPDATA%\Riptide\EdenBelow`. The launcher leaves your saves and manually installed copies alone.
+- Use **Change folder** to choose a drive or folder before installing. The launcher uses an `EdenBelow` subfolder for the game and remembers it for updates and repairs. Select a previous `EdenBelow` folder to reconnect it or choose **Default** for `%LOCALAPPDATA%\Riptide\EdenBelow`. Switching folders leaves previous files and saves in place. An empty folder needs a new install.
 
 The launcher checks signed updates. This playtest does not have a Windows publisher certificate. Check the download source and the SHA-256 digest on the [release page](https://github.com/riptide-actual/Eden-Below-Launcher/releases/latest) before running.
 
